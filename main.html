@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JohnLloyd Encierto - Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">CyberSecurity</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="darkModeToggle" class="dark-mode-btn">
+                    <i class="fas fa-shield-alt"></i> Secure Mode
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Defending the Digital Frontier</h2>
+            <p>John Lloyd Encierto- Cybersecurity Expert</p>
+            <a href="#projects" class="cta-btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I’m on a journey to learn cybersecurity, exploring ethical hacking, threat detection, and secure system design while developing skills in penetration testing, incident response, and building strong defenses against cyber threats.</p>
+                    <p>Certifications: PENDING PA MWEHEH</p>
+                </div>
+                <img src="me.jpg" alt="Your Profile" class="profile-img"> 
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>Penetration Testing</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="30%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <h3>Network Security</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="35%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <h3>Incident Response</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="20%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <h3>Tools</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="50%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Network Scanner</h3>
+                    <p>This Python-based network scanner detects devices within a network and captures packets for analysis. It uses the Scapy library and offers an easy-to-use interface for performing network diagnostics and security evaluations.</p>
+                    </p>
+                    <a href="https://github.com/Jaex10x/Simple-Advance-Network-Scanner/tree/main" target="_blank" class="project-link">View on GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Iot Network Simulator</h3>
+                    <p>An IoT network simulator is a tool used to model and test the behavior of Internet of Things (IoT) devices and networks in a virtual environment. It allows developers and researchers to simulate various scenarios, such as device communication, data transmission, and network congestion, without the need for physical hardware.</p>
+                    </p>
+                    <a href="https://github.com/Jaex10x/IoT-Network-Simulator" target="_blank" class="project-link">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Ready to secure your systems? Let's connect.</p>
+            <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"> 
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-btn">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/johnlloyd-encierto-0080a7308/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Jaex10x" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:johnlloydencierto@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
