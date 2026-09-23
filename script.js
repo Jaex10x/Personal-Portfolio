@@ -1,75 +1,156 @@
+// ========== TYPING ANIMATION ==========
+const titles = [
+    'Cyber Security Engineer',
+    'Penetration Tester',
+    'Network Analyst',
+    'Ethical Hacker'
+];
 
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
+const typedTextEl = document.getElementById('typed-text');
+let titleIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+const TYPING_SPEED = 80;
+const DELETING_SPEED = 40;
+const PAUSE_AFTER_TYPE = 2000;
+const PAUSE_AFTER_DELETE = 500;
+
+function type() {
+    const currentTitle = titles[titleIndex];
+
+    if (!isDeleting) {
+        // Typing
+        typedTextEl.textContent = currentTitle.substring(0, charIndex + 1);
+        charIndex++;
+
+        if (charIndex === currentTitle.length) {
+            // Finished typing — pause then start deleting
+            isDeleting = true;
+            setTimeout(type, PAUSE_AFTER_TYPE);
+            return;
+        }
+        setTimeout(type, TYPING_SPEED);
+    } else {
+        // Deleting
+        typedTextEl.textContent = currentTitle.substring(0, charIndex - 1);
+        charIndex--;
+
+        if (charIndex === 0) {
+            // Finished deleting — move to next title
+            isDeleting = false;
+            titleIndex = (titleIndex + 1) % titles.length;
+            setTimeout(type, PAUSE_AFTER_DELETE);
+            return;
+        }
+        setTimeout(type, DELETING_SPEED);
+    }
+}
+
+// Start typing on load
+document.addEventListener('DOMContentLoaded', () => {
+    type();
+});
+
+// ========== MOBILE MENU TOGGLE ==========
+const menuToggle = document.getElementById('menu-toggle');
+const mobileNav = document.getElementById('mobile-nav');
+
+menuToggle.addEventListener('click', () => {
+    mobileNav.classList.toggle('active');
+});
+
+// Close mobile nav when a link is clicked
+mobileNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+        mobileNav.classList.remove('active');
     });
 });
 
+// ========== HEADER SCROLL SHADOW ==========
+const header = document.getElementById('header');
 
-const hamburger = document.querySelector('.hamburger');
-const navMenu = document.querySelector('.nav-menu');
-
-hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navMenu.classList.toggle('active');
-});
-
-
-const darkModeToggle = document.getElementById('darkModeToggle');
-const body = document.body;
-
-darkModeToggle.addEventListener('click', () => {
-    body.classList.toggle('light-mode');
-    const icon = darkModeToggle.querySelector('i');
-    if (body.classList.contains('light-mode')) {
-        darkModeToggle.innerHTML = '<i class="fas fa-lock-open"></i> Normal Mode';
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 10) {
+        header.classList.add('scrolled');
     } else {
-        darkModeToggle.innerHTML = '<i class="fas fa-shield-alt"></i> Secure Mode';
+        header.classList.remove('scrolled');
     }
 });
 
+// ========== ACTIVE NAV LINK HIGHLIGHT ==========
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-desktop a, .mobile-nav a');
 
-const observerOptions = {
-    threshold: 0.5,
-    rootMargin: '0px 0px -100px 0px'
-};
+function updateActiveNav() {
+    const scrollY = window.scrollY + 120;
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const progress = entry.target.querySelector('.progress');
-            const width = progress.getAttribute('data-width');
-            progress.style.width = width;
+    sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        const id = section.getAttribute('id');
+
+        if (scrollY >= top && scrollY < top + height) {
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + id) {
+                    link.classList.add('active');
+                }
+            });
         }
     });
-}, observerOptions);
+}
 
-document.querySelectorAll('.progress').forEach(el => {
-    observer.observe(el.parentElement);
-});
+window.addEventListener('scroll', updateActiveNav);
 
-// Contact Form Validation
-const contactForm = document.getElementById('contactForm');
-contactForm.addEventListener('submit', (e) => {
-    const name = contactForm.querySelector('input[name="name"]').value;
-    const email = contactForm.querySelector('input[name="email"]').value;
-    const message = contactForm.querySelector('textarea[name="message"]').value;
+// ========== SKILL BAR ANIMATION ==========
+const skillFills = document.querySelectorAll('.skill-fill');
+let skillsAnimated = false;
 
-    if (!name || !email || !message) {
-        e.preventDefault();
-        alert('Please fill in all fields.');
-        return false;
+function animateSkills() {
+    const skillsSection = document.getElementById('skills');
+    if (!skillsSection) return;
+
+    const rect = skillsSection.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0 && !skillsAnimated) {
+        skillsAnimated = true;
+        skillFills.forEach(bar => {
+            const width = bar.getAttribute('data-width');
+            bar.style.width = width + '%';
+        });
     }
+}
 
-    if (!email.includes('@')) {
-        e.preventDefault();
-        alert('Please enter a valid email.');
-        return false;
-    }
-    alert('Form submitted successfully!');
-    return true;
+window.addEventListener('scroll', animateSkills);
+window.addEventListener('load', animateSkills);
 
-});
+// ========== SCROLL REVEAL ==========
+function addRevealClasses() {
+    const revealTargets = [
+        '.hero-text', '.hero-image',
+        '.about-image', '.about-text',
+        '.portfolio-card',
+        '.service-card',
+        '.skill-item',
+        '.experience-card',
+        '.contact-buttons'
+    ];
+
+    revealTargets.forEach(selector => {
+        document.querySelectorAll(selector).forEach(el => {
+            el.classList.add('reveal');
+        });
+    });
+}
+
+function handleReveal() {
+    document.querySelectorAll('.reveal').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 60) {
+            el.classList.add('visible');
+        }
+    });
+}
+
+addRevealClasses();
+handleReveal(); // Check on load
+window.addEventListener('scroll', handleReveal);
