@@ -1,42 +1,39 @@
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 // ========== TYPING ANIMATION ==========
 const titles = [
-    'Cyber Security Engineer',
-    'Penetration Tester',
-    'Network Analyst',
-    'Ethical Hacker'
+    'Full Stack Developer',
+    'Frontend Developer',
+    'Backend Developer',
+    'Mobile App Developer',
+    'Security-minded Engineer'
 ];
 
 const typedTextEl = document.getElementById('typed-text');
 let titleIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-const TYPING_SPEED = 80;
-const DELETING_SPEED = 40;
-const PAUSE_AFTER_TYPE = 2000;
-const PAUSE_AFTER_DELETE = 500;
+let charIndex = titles[0].length; // start fully typed so the role is readable immediately
+let isDeleting = true;
+const TYPING_SPEED = 75;
+const DELETING_SPEED = 35;
+const PAUSE_AFTER_TYPE = 2200;
+const PAUSE_AFTER_DELETE = 400;
 
 function type() {
     const currentTitle = titles[titleIndex];
 
     if (!isDeleting) {
-        // Typing
-        typedTextEl.textContent = currentTitle.substring(0, charIndex + 1);
         charIndex++;
-
+        typedTextEl.textContent = currentTitle.substring(0, charIndex);
         if (charIndex === currentTitle.length) {
-            // Finished typing — pause then start deleting
             isDeleting = true;
             setTimeout(type, PAUSE_AFTER_TYPE);
             return;
         }
         setTimeout(type, TYPING_SPEED);
     } else {
-        // Deleting
-        typedTextEl.textContent = currentTitle.substring(0, charIndex - 1);
         charIndex--;
-
+        typedTextEl.textContent = currentTitle.substring(0, charIndex);
         if (charIndex === 0) {
-            // Finished deleting — move to next title
             isDeleting = false;
             titleIndex = (titleIndex + 1) % titles.length;
             setTimeout(type, PAUSE_AFTER_DELETE);
@@ -46,111 +43,88 @@ function type() {
     }
 }
 
-// Start typing on load
-document.addEventListener('DOMContentLoaded', () => {
-    type();
-});
+if (typedTextEl && !prefersReducedMotion) {
+    typedTextEl.textContent = titles[0];
+    setTimeout(type, PAUSE_AFTER_TYPE);
+}
 
 // ========== MOBILE MENU TOGGLE ==========
 const menuToggle = document.getElementById('menu-toggle');
 const mobileNav = document.getElementById('mobile-nav');
 
+function setMenu(open) {
+    mobileNav.classList.toggle('active', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+}
+
 menuToggle.addEventListener('click', () => {
-    mobileNav.classList.toggle('active');
+    setMenu(!mobileNav.classList.contains('active'));
 });
 
-// Close mobile nav when a link is clicked
 mobileNav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        mobileNav.classList.remove('active');
-    });
+    link.addEventListener('click', () => setMenu(false));
 });
 
-// ========== HEADER SCROLL SHADOW ==========
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') setMenu(false);
+});
+
+// ========== HEADER SHADOW + ACTIVE NAV ==========
 const header = document.getElementById('header');
-
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 10) {
-        header.classList.add('scrolled');
-    } else {
-        header.classList.remove('scrolled');
-    }
-});
-
-// ========== ACTIVE NAV LINK HIGHLIGHT ==========
-const sections = document.querySelectorAll('section[id]');
+const sections = document.querySelectorAll('main section[id]');
 const navLinks = document.querySelectorAll('.nav-desktop a, .mobile-nav a');
 
-function updateActiveNav() {
-    const scrollY = window.scrollY + 120;
+function onScroll() {
+    header.classList.toggle('scrolled', window.scrollY > 10);
 
+    const scrollPos = window.scrollY + 120;
     sections.forEach(section => {
-        const top = section.offsetTop;
-        const height = section.offsetHeight;
         const id = section.getAttribute('id');
-
-        if (scrollY >= top && scrollY < top + height) {
+        if (scrollPos >= section.offsetTop && scrollPos < section.offsetTop + section.offsetHeight) {
             navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === '#' + id) {
-                    link.classList.add('active');
-                }
+                link.classList.toggle('active', link.getAttribute('href') === '#' + id);
             });
         }
     });
 }
 
-window.addEventListener('scroll', updateActiveNav);
-
-// ========== SKILL BAR ANIMATION ==========
-const skillFills = document.querySelectorAll('.skill-fill');
-let skillsAnimated = false;
-
-function animateSkills() {
-    const skillsSection = document.getElementById('skills');
-    if (!skillsSection) return;
-
-    const rect = skillsSection.getBoundingClientRect();
-    if (rect.top < window.innerHeight && rect.bottom > 0 && !skillsAnimated) {
-        skillsAnimated = true;
-        skillFills.forEach(bar => {
-            const width = bar.getAttribute('data-width');
-            bar.style.width = width + '%';
-        });
-    }
-}
-
-window.addEventListener('scroll', animateSkills);
-window.addEventListener('load', animateSkills);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
 
 // ========== SCROLL REVEAL ==========
-function addRevealClasses() {
-    const revealTargets = [
-        '.hero-text', '.hero-image',
-        '.about-image', '.about-text',
-        '.portfolio-card',
-        '.service-card',
-        '.skill-item',
-        '.experience-card',
-        '.contact-buttons'
-    ];
+const revealTargets = document.querySelectorAll(
+    '.about-text, .why-card, .portfolio-card, .service-card, .stack-group, .timeline-item, .edu-cert-grid .experience-block, .contact-card'
+);
 
-    revealTargets.forEach(selector => {
-        document.querySelectorAll(selector).forEach(el => {
-            el.classList.add('reveal');
+if ('IntersectionObserver' in window && !prefersReducedMotion) {
+    revealTargets.forEach(el => el.classList.add('reveal'));
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
         });
-    });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealTargets.forEach(el => observer.observe(el));
 }
 
-function handleReveal() {
-    document.querySelectorAll('.reveal').forEach(el => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight - 60) {
-            el.classList.add('visible');
+// ========== COPY EMAIL ==========
+const copyBtn = document.getElementById('copy-email');
+
+if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+        const email = copyBtn.dataset.email;
+        try {
+            await navigator.clipboard.writeText(email);
+            copyBtn.textContent = 'Copied!';
+        } catch {
+            copyBtn.textContent = email;
         }
+        setTimeout(() => { copyBtn.textContent = 'Copy email'; }, 2000);
     });
 }
 
-addRevealClasses();
-handleReveal(); // Check on load
-window.addEventListener('scroll', handleReveal);
+// ========== FOOTER YEAR ==========
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();

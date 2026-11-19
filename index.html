@@ -3,137 +3,237 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Lloyd Encierto — Cyber Security Engineer Portfolio</title>
-    <meta name="description" content="John Lloyd Encierto's portfolio — Cyber Security Engineer, Penetration Tester, Network Analyst, and Ethical Hacker.">
+    <title>John Lloyd Encierto — Full Stack Developer</title>
+    <meta name="description" content="John Lloyd Encierto — Full Stack Developer from Cebu City, Philippines. Builds web and mobile apps with React, Kotlin, Java and Python, with a background in Information Security and QA. Open to part-time and freelance work.">
+    <meta name="author" content="John Lloyd Encierto">
+    <meta name="theme-color" content="#1770b5">
+
+    <!-- Link previews (LinkedIn, Facebook, Messenger) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="John Lloyd Encierto — Full Stack Developer">
+    <meta property="og:description" content="Full Stack Developer from Cebu City with a security mindset. Open to part-time and freelance work.">
+    <meta property="og:image" content="images/kasalig-bai.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='36' fill='white'%3EJ%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
     <!-- ========== HEADER / NAV ========== -->
     <header id="header">
-        <a href="#" class="logo">
-            <svg width="36" height="36" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208 208-93.1 208-208S370.9 48 256 48zm0 398.7c-105.1 0-190.7-85.5-190.7-190.7 0-105.1 85.5-190.7 190.7-190.7 105.1 0 190.7 85.5 190.7 190.7 0 105.1-85.6 190.7-190.7 190.7z" fill="currentColor"/>
-                <path d="M256 128c-70.7 0-128 57.3-128 128s57.3 128 128 128 128-57.3 128-128-57.3-128-128-128zm0 230c-56.3 0-102-45.7-102-102s45.7-102 102-102 102 45.7 102 102-45.7 102-102 102z" fill="currentColor"/>
-                <circle cx="256" cy="256" r="42" fill="currentColor"/>
-            </svg>
+        <a href="#home" class="logo" aria-label="John Lloyd Encierto — back to top">
+            <span class="logo-mark">J</span>
             <span>John Lloyd</span>
         </a>
-        <nav class="nav-desktop" id="nav-desktop">
+        <nav class="nav-desktop" id="nav-desktop" aria-label="Main">
             <ul>
                 <li><a href="#about">About</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#experiences">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="5" y1="17" x2="13" y2="17"/>
-                <line x1="5" y1="12" x2="19" y2="12"/>
-                <line x1="11" y1="7" x2="19" y2="7"/>
-            </svg>
-        </button>
+        <div class="header-actions">
+            <a href="John_Lloyd_Encierto_Resume.pdf" class="btn btn-primary btn-sm header-resume" download>Resume</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="17" x2="13" y2="17"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <line x1="11" y1="7" x2="19" y2="7"/>
+                </svg>
+            </button>
+        </div>
     </header>
 
     <!-- Mobile Nav -->
     <div class="mobile-nav" id="mobile-nav">
         <ul>
             <li><a href="#about">About</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#experiences">Experience</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li><a href="John_Lloyd_Encierto_Resume.pdf" download>Download Resume</a></li>
         </ul>
     </div>
 
     <!-- Spacer for fixed header -->
     <div class="header-spacer"></div>
 
+    <main id="main">
     <!-- ========== HERO ========== -->
     <section id="home">
         <div class="container hero-content">
             <div class="hero-text">
-                <h1>
-                    <span class="typed-text" id="typed-text"></span>
-                    <span class="cursor" id="cursor">|</span>
-                </h1>
-                <p>Hi, My name is John Lloyd Encierto, a passionate Cyber Security professional dedicated to securing digital infrastructure and identifying vulnerabilities before they become threats.</p>
-                <div class="social-icons">
-                    <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
-                        <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/>
-                        </svg>
+                <p class="hero-hello">Hi, I'm</p>
+                <h1 class="hero-name">John Lloyd Encierto</h1>
+                <p class="hero-role">
+                    <span class="typed-text" id="typed-text">Full Stack Developer</span><span class="cursor" id="cursor" aria-hidden="true">|</span>
+                </p>
+                <p class="hero-summary">I build functional, user-friendly, and reliable web and mobile applications — from <strong>React</strong> web apps to <strong>Kotlin</strong> mobile apps — with a background in <strong>Information Security</strong> and <strong>QA testing</strong> that helps me ship code that is safe and well-tested.</p>
+                <div class="hero-cta">
+                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="John_Lloyd_Encierto_Resume.pdf" class="btn btn-outline" download>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+                        Download Resume
                     </a>
-                    <a href="mailto:johnlloyd@email.com" target="_blank" aria-label="Email">
-                        <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M20 18h-2V9.25L12 13L6 9.25V18H4V6h1.2l6.8 4.25L18.8 6H20m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/>
-                        </svg>
+                </div>
+                <ul class="hero-facts">
+                    <li>📍 Cebu City, Philippines</li>
+                    <li>💻 Remote-ready</li>
+                    <li>🎓 BSIT @ CIT-U</li>
+                </ul>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/john-lloyd-encierto-b468a4431/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/></svg>
+                    </a>
+                    <a href="https://github.com/Jaex10x" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/johnlloyd.encierto.94" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02c0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89c1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02"/></svg>
+                    </a>
+                    <a href="mailto:johnlloydencierto@gmail.com" aria-label="Email">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M20 18h-2V9.25L12 13L6 9.25V18H4V6h1.2l6.8 4.25L18.8 6H20m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/></svg>
                     </a>
                 </div>
             </div>
             <div class="hero-image">
-                <div class="selfie" id="selfie"></div>
+                <div class="selfie" id="selfie" role="img" aria-label="Photo of John Lloyd Encierto"></div>
             </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats-strip" aria-label="Highlights">
+        <div class="container stats-grid">
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Professional roles</span></div>
+            <div class="stat"><span class="stat-num">4</span><span class="stat-label">Projects built</span></div>
+            <div class="stat"><span class="stat-num">5</span><span class="stat-label">Certificates</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Remote experience</span></div>
         </div>
     </section>
 
     <!-- ========== ABOUT ========== -->
     <section id="about">
-        <div class="container about-content">
-            <div class="about-image">
-                <img src="me.jpg" alt="John Lloyd Encierto" loading="lazy">
-            </div>
+        <div class="container">
             <div class="about-text">
-                <h2 class="section-label">About</h2>
-                <h3 class="section-title">A self taught with a lot of interest in Cyber Security</h3>
-                <p>Hi, I am John Lloyd, a passionate cybersecurity enthusiast. My interest has always been in Cyber Security. I want to ensure that security is our top priority within our quickly developing world and would like to contribute to a more secure environment.</p>
-                <p>I like to keep myself relevant by solving Capture The Flags and following the latest IT developments. I would like to improve myself within the Cyber Security field in order to become a top-tier Penetration Tester. I always keep a close eye on newly discovered vulnerabilities and like to challenge myself with unsolved weaknesses. I am someone who wants to make the world a more secure place for the next generation, even if it goes unnoticed.</p>
+                <h2 class="section-label">About Me</h2>
+                <h3 class="section-title">A Full Stack Developer with a security mindset</h3>
+                <p>I'm a motivated Full Stack Developer with practical experience in web and application development, frontend and backend technologies, and database management. I enjoy turning real problems into working products — like a scheduling app for students and an AI assistant that helps citizens with government requirements.</p>
+                <p>What sets me apart is the range of perspectives I bring to a team. As an <strong>Information Security Associate</strong> at Skillfront, I analyzed security logs, investigated suspicious activity, and assisted with vulnerability scanning and penetration testing. As a <strong>QA Technical Intern</strong> at Symph, I wrote test cases and worked with developers to catch defects before release. Both make me a developer who builds with security and quality in mind from day one.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6l-6-6M8 6l-6 6l6 6"/></svg>
+                    </div>
+                    <h4>End-to-end builder</h4>
+                    <p>Frontend, backend, REST APIs and databases — I can take a feature from idea to working product.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3l-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>Security-minded</h4>
+                    <p>Hands-on Information Security experience means I think about threats and data protection while I code.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    </div>
+                    <h4>Quality-focused</h4>
+                    <p>QA experience writing test cases and reproducing bugs — I test my own work before it reaches you.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10a15.3 15.3 0 0 1-4 10a15.3 15.3 0 0 1-4-10a15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h4>Remote-ready</h4>
+                    <p>Every role I've held has been remote — I communicate clearly and deliver without supervision.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- ========== PORTFOLIO ========== -->
+    <!-- ========== PROJECTS ========== -->
     <section id="portfolio" class="bg-section">
         <div class="container">
-            <h2 class="section-label">Portfolio</h2>
-            <h3 class="section-title">Homemade projects to become the best</h3>
+            <h2 class="section-label">Projects</h2>
+            <h3 class="section-title">Things I've built</h3>
             <div class="portfolio-grid">
-                <div class="portfolio-card">
+                <article class="portfolio-card">
+                    <div class="portfolio-card-img">
+                        <img src="images/kasalig-bai.png" alt="Kasalig bAI homepage — Government Requirements, Made Simple" loading="lazy">
+                        <span class="card-status">In development</span>
+                    </div>
+                    <div class="portfolio-body">
+                        <span class="portfolio-meta">2026 - Present · AI Web App</span>
+                        <h4>Kasalig bAI</h4>
+                        <p>An AI-powered customer support assistant that helps people navigate and fulfill their government service requirements with ease — reducing confusion, red tape, and repeated office visits.</p>
+                        <ul class="stack">
+                            <li>AI Chat Assistant</li>
+                            <li>Web App</li>
+                            <li>Full Stack</li>
+                        </ul>
+                        <a href="https://github.com/Jaex10x" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub →</a>
+                    </div>
+                </article>
+                <article class="portfolio-card">
+                    <div class="portfolio-card-img portfolio-card-phone">
+                        <img src="images/alastro.png" alt="Alastro mobile app — weekly schedule of study sessions and meetings" loading="lazy">
+                    </div>
+                    <div class="portfolio-body">
+                        <span class="portfolio-meta">2025 · Mobile App</span>
+                        <h4>Alastro</h4>
+                        <p>A mobile app that helps students organize their academic schedules, manage tasks, and keep track of important meetings and deadlines — so they can manage their time effectively and keep up with their responsibilities.</p>
+                        <ul class="stack">
+                            <li>Kotlin</li>
+                            <li>Android</li>
+                            <li>Mobile UI</li>
+                        </ul>
+                        <a href="https://github.com/Jaex10x" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub →</a>
+                    </div>
+                </article>
+                <article class="portfolio-card">
                     <div class="portfolio-card-img">
                         <img src="images/iot-network-simulator.jpg" alt="IoT Network Simulator — simulation logs, packet latency distribution, and sensor data charts" loading="lazy">
-                        <div class="portfolio-card-overlay">
-                            <div class="portfolio-icon">
-                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                    <circle cx="12" cy="5" r="2"/>
-                                    <circle cx="5" cy="19" r="2"/>
-                                    <circle cx="19" cy="19" r="2"/>
-                                    <path d="M12 7v4m-5.2 5.6L11 13m7.2 5.6L13 13"/>
-                                    <circle cx="12" cy="13" r="2"/>
-                                </svg>
-                            </div>
-                        </div>
+                        <span class="card-status">In development</span>
                     </div>
-                    <h4>IoT Network Simulator</h4>
-                    <p>A Python-based IoT network simulator that models device communication, data transmission, and network behavior in a virtual environment. Features real-time simulation logs, packet latency analysis, and sensor data visualization with interactive plots.</p>
-                </div>
-                <div class="portfolio-card">
+                    <div class="portfolio-body">
+                        <span class="portfolio-meta">2025 - Present · Simulation Tool</span>
+                        <h4>IoT Network Simulator</h4>
+                        <p>A tool that models how IoT devices and networks behave in a virtual environment. Developers and researchers can simulate device communication, data transmission, and network congestion without physical hardware — with real-time logs, packet latency analysis, and sensor data charts.</p>
+                        <ul class="stack">
+                            <li>Python</li>
+                            <li>Networking</li>
+                            <li>Data Visualization</li>
+                        </ul>
+                        <a href="https://github.com/Jaex10x" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub →</a>
+                    </div>
+                </article>
+                <article class="portfolio-card">
                     <div class="portfolio-card-img">
-                        <img src="images/keylogger-dashboard.jpg" alt="Keylogger — encrypted keystroke logging, system profiling, and key frequency heatmap dashboard" loading="lazy">
-                        <div class="portfolio-card-overlay">
-                            <div class="portfolio-icon">
-                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                            </div>
-                        </div>
+                        <img src="images/keylogger-dashboard.jpg" alt="Keylogger research tool — encrypted logging, system profiling, and key frequency heatmap dashboard" loading="lazy">
                     </div>
-                    <h4>Keylogger</h4>
-                    <p>A Python-based ethical keylogger built for security research and penetration testing. Features encrypted keystroke logging, real-time dashboard monitoring, system profiling with CPU/RAM metrics, and comprehensive reporting with key frequency heatmaps and daily activity charts.</p>
-                </div>
+                    <div class="portfolio-body">
+                        <span class="portfolio-meta">Security Research</span>
+                        <h4>Keylogger (Ethical Research)</h4>
+                        <p>A Python-based ethical keylogger built for security research and authorized penetration testing. Features encrypted logging, a real-time monitoring dashboard, system profiling with CPU/RAM metrics, and reports with key frequency heatmaps and daily activity charts.</p>
+                        <ul class="stack">
+                            <li>Python</li>
+                            <li>Encryption</li>
+                            <li>Dashboard</li>
+                        </ul>
+                        <a href="https://github.com/Jaex10x" target="_blank" rel="noopener noreferrer" class="card-link">View on GitHub →</a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -141,45 +241,36 @@
     <!-- ========== SERVICES ========== -->
     <section id="services">
         <div class="container">
-            <h2 class="section-label">Services</h2>
-            <h3 class="section-title">One of my finest specialties</h3>
+            <h2 class="section-label">What I Do</h2>
+            <h3 class="section-title">How I can help your team</h3>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M4.93 3.93A9.97 9.97 0 0 0 2 11c0 2.76 1.12 5.26 2.93 7.07l1.41-1.41A7.94 7.94 0 0 1 4 11c0-2.21.89-4.22 2.34-5.66zm14.14 0l-1.41 1.41A7.96 7.96 0 0 1 20 11c0 2.22-.89 4.22-2.34 5.66l1.41 1.41A9.97 9.97 0 0 0 22 11c0-2.76-1.12-5.26-2.93-7.07M7.76 6.76A5.98 5.98 0 0 0 6 11c0 1.65.67 3.15 1.76 4.24l1.41-1.41A4 4 0 0 1 8 11c0-1.11.45-2.11 1.17-2.83zm8.48 0l-1.41 1.41A4 4 0 0 1 16 11c0 1.11-.45 2.11-1.17 2.83l1.41 1.41A5.98 5.98 0 0 0 18 11c0-1.65-.67-3.15-1.76-4.24M12 9a2 2 0 0 0-2 2a2 2 0 0 0 2 2a2 2 0 0 0 2-2a2 2 0 0 0-2-2m-1 6v4h-1a1 1 0 0 0-1 1H2v2h7a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1h7v-2h-7a1 1 0 0 0-1-1h-1v-4z"/>
-                        </svg>
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M7 8l-2 2l2 2M17 8l2 2l-2 2M13 7l-2 6"/></svg>
                     </div>
-                    <h4>Network Attacks</h4>
-                    <p>I'm able to use powerful tools and methods like Airmon-ng, Evil Twin, Bruteforce, Wireshark and MITM. These allow me to conduct a range of attacks and analyses on networks, identify vulnerabilities and potential entry points for unauthorized access.</p>
+                    <h4>Frontend Development</h4>
+                    <p>Responsive, user-friendly interfaces with HTML, CSS, JavaScript and React — clean layouts that work on every screen size.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
-                        <svg width="48" height="48" viewBox="0 0 256 256" fill="currentColor">
-                            <path d="M48 56v144a8 8 0 0 1-16 0V56a8 8 0 0 1 16 0m92 54.5l-20 6.5V96a8 8 0 0 0-16 0v21l-20-6.5a8 8 0 0 0-5 15.22l20 6.49l-12.34 17a8 8 0 1 0 12.94 9.4l12.34-17l12.34 17a8 8 0 1 0 12.94-9.4l-12.34-17l20-6.49A8 8 0 0 0 140 110.5m106 5.14a8 8 0 0 0-10-5.14l-20 6.5V96a8 8 0 0 0-16 0v21l-20-6.49a8 8 0 0 0-4.95 15.22l20 6.49l-12.34 17a8 8 0 1 0 12.94 9.4l12.34-17l12.34 17a8 8 0 1 0 12.94-9.4l-12.34-17l20-6.49a8 8 0 0 0 5.07-10.09"/>
-                        </svg>
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
                     </div>
-                    <h4>Password Attacks</h4>
-                    <p>I'm able to use multiple techniques to attack passwords like Cryptography, Pass-The-Hash, Bruteforce and Phishing attacks. These allow me to intercept accounts with the so called secure passwords.</p>
+                    <h4>Backend &amp; REST APIs</h4>
+                    <p>Backend services, REST APIs, and well-structured databases that keep application data organized, consistent, and reliable.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M3.338 17A10 10 0 0 0 12 22a10 10 0 0 0 8.662-5M3.338 7A10 10 0 0 1 12 2a10 10 0 0 1 8.662 5"/>
-                            <path d="M13 21.95s1.408-1.853 2.295-4.95M13 2.05S14.408 3.902 15.295 7M11 21.95S9.592 20.098 8.705 17M11 2.05S9.592 3.902 8.705 7M9 10l1.5 5l1.5-5l1.5 5l1.5-5M1 10l1.5 5L4 10l1.5 5L7 10m10 0l1.5 5l1.5-5l1.5 5l1.5-5"/>
-                        </svg>
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
                     </div>
-                    <h4>Website Attacks</h4>
-                    <p>I'm able to use vulnerabilities to my advantage like SQL and XSS injections, SSRF, No-Redirect, WordPress vulnerabilities and Web Shells. These allow me to gain unauthorized access to Databases, Admin panels and Server Backdoors.</p>
+                    <h4>Mobile App Development</h4>
+                    <p>Android apps in Kotlin that solve everyday problems — like Alastro, which helps students manage schedules, tasks, and meetings.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M3 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v.67l-2.5-1.11l-6.5 2.88V15H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h8c.06 2.25 1 4.4 2.46 6H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M8 5h1V3H8zm0 8h1v-2H8zm0 8h1v-2H8zM4 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2zm13.5-7l4.5 2v3c0 2.78-1.92 5.37-4.5 6c-2.58-.63-4.5-3.22-4.5-6v-3zm0 1.94L15 15.06v2.66c0 1.54 1.07 2.98 2.5 3.34z"/>
-                        </svg>
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3l-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2l4-4"/></svg>
                     </div>
-                    <h4>Server Attacks</h4>
-                    <p>I'm able to use powerful tools and methods like DNS Floods, TCP/UDP attacks, Nmap, FTP/SSH attacks and Firewall Bypasses. These allow me to gain unauthorized access to servers and clients and put them offline.</p>
+                    <h4>Security &amp; QA</h4>
+                    <p>Security log analysis, vulnerability scanning support, and thorough testing — so what ships is safe and works as intended.</p>
                 </div>
             </div>
         </div>
@@ -189,154 +280,132 @@
     <section id="skills" class="bg-section">
         <div class="container">
             <h2 class="section-label">Skills</h2>
-            <h3 class="section-title">Mastering skills that are beyond legal</h3>
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <div class="skill-header">
-                        <span>Network Mapper</span>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Professional</span>
-                        <span class="tag">5 years experience</span>
-                    </div>
+            <h3 class="section-title">My tech stack</h3>
+            <div class="stack-grid">
+                <div class="stack-group">
+                    <h4>Frontend</h4>
+                    <ul class="chips">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React JS</li><li>Responsive Design</li>
+                    </ul>
                 </div>
-                <div class="skill-item">
-                    <div class="skill-header">
-                        <span>Brute Force Attacks</span>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Professional</span>
-                        <span class="tag">4 years experience</span>
-                    </div>
+                <div class="stack-group">
+                    <h4>Backend &amp; APIs</h4>
+                    <ul class="chips">
+                        <li>Java</li><li>Python</li><li>C</li><li>REST API Development</li>
+                    </ul>
                 </div>
-                <div class="skill-item">
-                    <div class="skill-header">
-                        <span>Linux (Debian)</span>
-                        <span class="skill-percent">70%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Intermediate</span>
-                        <span class="tag">8 years experience</span>
-                    </div>
+                <div class="stack-group">
+                    <h4>Mobile</h4>
+                    <ul class="chips">
+                        <li>Kotlin</li><li>Android</li>
+                    </ul>
                 </div>
-                <div class="skill-item">
-                    <div class="skill-header">
-                        <span>IoT Network ScannerF</span>
-                        <span class="skill-percent">70%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Intermediate</span>
-                        <span class="tag">2 years experience</span>
-                    </div>
+                <div class="stack-group">
+                    <h4>Data</h4>
+                    <ul class="chips">
+                        <li>Database Management</li><li>SQL</li><li>Data Visualization</li>
+                    </ul>
                 </div>
-                <div class="skill-item">
-                    <div class="skill-header">
-                        <span>Injection Attacks</span>
-                        <span class="skill-percent">50%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Intermediate</span>
-                        <span class="tag">3 years experience</span>
-                    </div>
+                <div class="stack-group">
+                    <h4>Information Security</h4>
+                    <ul class="chips">
+                        <li>Security Log Analysis</li><li>Vulnerability Scanning</li><li>Penetration Testing</li><li>Security Awareness</li><li>Networking Fundamentals</li>
+                    </ul>
                 </div>
-                <div class="skill-item">
-                    <div class="skill-header">
-                        <span>Burp Suite</span>
-                        <span class="skill-percent">40%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="40"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Beginner</span>
-                        <span class="tag">1 years experience</span>
-                    </div>
-                </div>
-                <div class="skill-item skill-item-center">
-                    <div class="skill-header">
-                        <span>Python</span>
-                        <span class="skill-percent">30%</span>
-                    </div>
-                    <div class="skill-bar"><div class="skill-fill" data-width="30"></div></div>
-                    <div class="skill-tags">
-                        <span class="tag">Beginner</span>
-                        <span class="tag">1 years experience</span>
-                    </div>
+                <div class="stack-group">
+                    <h4>QA &amp; Workflow</h4>
+                    <ul class="chips">
+                        <li>Test Cases &amp; Scenarios</li><li>Bug Reporting</li><li>Git &amp; GitHub</li><li>Team Collaboration</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ========== EXPERIENCES ========== -->
+    <!-- ========== EXPERIENCE ========== -->
     <section id="experiences">
         <div class="container">
-            <!-- Work Experience -->
             <div class="experience-block">
-                <h2 class="section-label">Experiences</h2>
-                <h3 class="section-title">Work Experience</h3>
-                <div class="experience-cards">
-                    <div class="experience-card">
-                        <span class="exp-badge">2021</span>
-                        <h4>Cyber Security Intern</h4>
-                        <a href="https://ecodation.com/" target="_blank" class="exp-link">
-                            Ecodation
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>
-                        </a>
-                        <p>My activities as an Intern Cyber Security Specialist at Ecodation were to research the following sections within Cyber Security:</p>
-                        <ul>
-                            <li>The importance of Cyber Security in organisations.</li>
-                            <li>Workgroup & Active Directory.</li>
-                            <li>ISO 27001.</li>
-                            <li>The current GDPR laws.</li>
-                            <li>LAN, WAN & VLAN.</li>
-                            <li>VPN, IPSEC-VPN, MPLS-VPN & Site-to-Site VPN Concepts.</li>
-                            <li>TCP & UDP ports, Inbound and Outbound Rules.</li>
-                        </ul>
-                    </div>
-                </div>
+                <h2 class="section-label">Experience</h2>
+                <h3 class="section-title">Where I've worked</h3>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="experience-card">
+                            <div class="exp-head">
+                                <div>
+                                    <h4>Information Security Associate</h4>
+                                    <span class="exp-school">Skillfront</span>
+                                </div>
+                                <span class="exp-badge">Aug 2026 - Nov 2026 · Remote</span>
+                            </div>
+                            <p>Helped protect the organization's systems, networks, applications, and data from unauthorized access, cyberattacks, and security threats.</p>
+                            <ul>
+                                <li>Analyzed security logs and investigated suspicious activities.</li>
+                                <li>Assisted with vulnerability scanning and penetration testing.</li>
+                                <li>Educated employees about cybersecurity awareness.</li>
+                                <li>Helped implement measures to prevent data breaches and other security incidents.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="experience-card">
+                            <div class="exp-head">
+                                <div>
+                                    <h4>QA Technical Intern</h4>
+                                    <span class="exp-school">Symph</span>
+                                </div>
+                                <span class="exp-badge">Sep 2026 - Nov 2026 · Remote</span>
+                            </div>
+                            <ul>
+                                <li>Tested web and mobile applications to identify, document, and report defects before release.</li>
+                                <li>Wrote and executed test cases and test scenarios to verify that features met requirements.</li>
+                                <li>Worked with developers to reproduce issues, verify fixes, and support quality across the development cycle.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="experience-card">
+                            <div class="exp-head">
+                                <div>
+                                    <h4>Application Developer</h4>
+                                    <span class="exp-school">Freelance</span>
+                                </div>
+                                <span class="exp-badge">Sep 2025 - Feb 2026 · Remote</span>
+                            </div>
+                            <ul>
+                                <li>Built <strong>Alastro</strong>, a Kotlin mobile app that helps students keep track of their schedules, tasks, and important meetings.</li>
+                                <li>Built <strong>HealthMe</strong> for nursing students, a React JS app for assessing and understanding blood pressure readings.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
             </div>
 
-            <!-- Education -->
-            <div class="experience-block">
-                <h2 class="section-label">Experiences</h2>
-                <h3 class="section-title">Education</h3>
-                <div class="experience-cards">
+            <div class="edu-cert-grid">
+                <div class="experience-block">
+                    <h2 class="section-label">Education</h2>
                     <div class="experience-card">
-                        <span class="exp-badge">2024 - 2028</span>
-                        <h4>Bachelor of Science in Information Technology</h4>
+                        <span class="exp-badge">2024 - Present</span>
+                        <h4>BS Information Technology</h4>
                         <span class="exp-school">Cebu Institute of Technology - University</span>
-                        <p>I am currently taking a Bachelor of Science in Information Technology at Cebu Institute of Technology - University.</p>
+                        <p>Currently pursuing a Bachelor of Science in Information Technology.</p>
                     </div>
                 </div>
-            </div>
 
-            <!-- Courses -->
-            <div class="experience-block">
-                <h2 class="section-label">Experiences</h2>
-                <h3 class="section-title">Certificates</h3>
-                <div class="experience-cards">
+                <div class="experience-block" id="certificates">
+                    <h2 class="section-label">Certificates</h2>
                     <div class="experience-card">
-                        <span class="exp-badge">2026</span>
-                        <h4>Information Security Associate</h4>
-                        <a href="https://www.isc2.org/" target="_blank" class="exp-link">
-                            (ISC)²
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>
-                        </a>
-                        <p>While taking the Information Security Course, I was tested on the following sections:</p>
-                        <ul>
-                            <li>Networking Fundamentals.</li>
-                            <li>Information Security Fundamentals.</li>
-                            <li>Network Analysis.</li>
-                            <li>Cloud Security.</li>
-                            <li>Security Architecture and Design.</li>
+                        <ul class="cert-list">
+                            <li>
+                                <strong>Information Security Associate</strong>
+                                <span>Networking, Information Security, Network Analysis, Cloud Security, Security Architecture &amp; Design</span>
+                            </li>
+                            <li><strong>Java Certificate</strong></li>
+                            <li><strong>C Certificate</strong></li>
+                            <li><strong>Backend Development</strong></li>
+                            <li><strong>Development</strong></li>
                         </ul>
                     </div>
-                    
                 </div>
             </div>
         </div>
@@ -345,79 +414,41 @@
     <!-- ========== CONTACT ========== -->
     <section id="contact" class="bg-section">
         <div class="container">
-            <h2 class="section-label">Contact</h2>
-            <h3 class="section-title">Let's drink some coffee and get to know each other better</h3>
-            <div class="contact-buttons">
-                <a href="https://www.linkedin.com/in/john-lloyd-encierto-b468a4431/" target="_blank" class="contact-btn" aria-label="LinkedIn">
-                    <div class="contact-btn-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/>
-                        </svg>
-                    </div>
-                    <span>LinkedIn</span>
-                </a>
-                <a href="mailto:johnlloydencierto@email.com" target="_blank" class="contact-btn" aria-label="Email">
-                    <div class="contact-btn-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M20 18h-2V9.25L12 13L6 9.25V18H4V6h1.2l6.8 4.25L18.8 6H20m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/>
-                        </svg>
-                    </div>
-                    <span>Mail</span>
-                </a>
+            <div class="contact-card">
+                <h2 class="section-label">Contact</h2>
+                <h3 class="section-title">Let's build something together</h3>
+                <p class="contact-lead">I'm currently open to <strong>part-time</strong> and <strong>freelance</strong> developer roles. If you think I'd be a good fit for your team, I'd love to hear from you.</p>
+                <div class="contact-email">
+                    <a href="mailto:johnlloydencierto@gmail.com" class="btn btn-primary btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 18h-2V9.25L12 13L6 9.25V18H4V6h1.2l6.8 4.25L18.8 6H20m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/></svg>
+                        johnlloydencierto@gmail.com
+                    </a>
+                    <button type="button" class="btn btn-outline btn-lg" id="copy-email" data-email="johnlloydencierto@gmail.com">Copy email</button>
+                </div>
+                <div class="contact-buttons">
+                    <a href="https://www.linkedin.com/in/john-lloyd-encierto-b468a4431/" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn</a>
+                    <a href="https://github.com/Jaex10x" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub</a>
+                    <a href="https://www.facebook.com/johnlloyd.encierto.94" target="_blank" rel="noopener noreferrer" class="contact-link">Facebook</a>
+                    <a href="John_Lloyd_Encierto_Resume.pdf" class="contact-link" download>Resume (PDF)</a>
+                </div>
+                <p class="contact-location">📍 Cebu City, Philippines · Available for remote work</p>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- ========== FOOTER ========== -->
-    <section id="footer-section">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <div class="footer-logo">
-                    <svg width="48" height="48" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208 208-93.1 208-208S370.9 48 256 48zm0 398.7c-105.1 0-190.7-85.5-190.7-190.7 0-105.1 85.5-190.7 190.7-190.7 105.1 0 190.7 85.5 190.7 190.7 0 105.1-85.6 190.7-190.7 190.7z" fill="currentColor"/>
-                        <path d="M256 128c-70.7 0-128 57.3-128 128s57.3 128 128 128 128-57.3 128-128-57.3-128-128-128zm0 230c-56.3 0-102-45.7-102-102s45.7-102 102-102 102 45.7 102 102-45.7 102-102 102z" fill="currentColor"/>
-                        <circle cx="256" cy="256" r="42" fill="currentColor"/>
-                    </svg>
-                    <span>John Lloyd Encierto</span>
-                </div>
-                <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/john-lloyd-encierto-b468a4431/" target="_blank" aria-label="LinkedIn">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/>
-                        </svg>
-                    </a>
-                    <a href="mailto:johnlloyd@email.com" target="_blank" aria-label="Email">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M20 18h-2V9.25L12 13L6 9.25V18H4V6h1.2l6.8 4.25L18.8 6H20m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-            <div class="footer-links">
-                <div class="footer-col">
-                    <h5>Experiences</h5>
-                    <ul>
-                        <li><a href="#">Certificates</a></li>
-                        <li><a href="https://ecodation.com/" target="_blank">Ecodation</a></li>
-                        <li><a href="https://www.btkakademi.gov.tr" target="_blank">BTK Akademi</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h5>Menu</h5>
-                    <ul>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#skills">Skills</a></li>
-                        <li><a href="#experiences">Experiences</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; <span id="year">2026</span> John Lloyd Encierto · Full Stack Developer</span>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#about">About</a>
+                <a href="#portfolio">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experiences">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
-    </section>
-    <footer>
-        <small>&copy; Copyright 2026 John Lloyd Encierto. All Rights Reserved</small>
     </footer>
 
     <script src="script.js"></script>
